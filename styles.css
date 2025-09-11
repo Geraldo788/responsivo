@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body { 
+    color: #ffff;
+}
+
+.container{
+    max-width: 1400px;
+    min-width: 700px;
+    margin: 0 auto;
+    background-color: brown;
+}
+
+.box {  
+    display: inline-block;
+    width: 698px;
+    background-color: steelblue;
+    padding: 20px;
+    font-size: 2rem;
+    }
+
+@media (max-width: 1400px) {
+.box{ 
+width: 498px;
+}
+}
